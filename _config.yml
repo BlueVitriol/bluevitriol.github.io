@@ -1,2 +1,2 @@
 site: https://bluevitriol.github.io
-remote_theme: "jekyll/minima@1e8a445"
+theme: jekyll-theme-minimal
